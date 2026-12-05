@@ -7,6 +7,7 @@
     "producer": "tsx producer/src/index.ts",
     "consumer": "tsx consumer/src/index.ts",
     "update": "tsx producer/src/update-product.ts",
+    "seed": "tsx producer/src/seed.ts",
     "build": "tsc"
   },
   "keywords": [],

@@ -11,6 +11,7 @@
   },
   "include": [
     "producer/src/**/*.ts",
-    "consumer/src/**/*.ts"
+    "consumer/src/**/*.ts",
+    "shared/**/*.ts"
   ]
 }

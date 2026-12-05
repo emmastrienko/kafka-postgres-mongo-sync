@@ -115,11 +115,14 @@ Start the consumer:
 npm run consumer
 ```
 
-Optional update script:
+Optional database bootstrap and update scripts:
 
 ```bash
+npm run seed
 npm run update
 ```
+
+The `seed` script creates the PostgreSQL `"Products"` table if it does not exist and inserts sample products so the producer and update script can run immediately.
 
 ## Producer behavior
 
@@ -144,6 +147,7 @@ The consumer:
 ## Notes
 
 - The producer uses polling with a 5-second interval.
+- KafkaJS logs use a concise, human-readable format; warning and error messages remain visible.
 - Kafka messages are keyed by product ID.
 - The MongoDB collection is created if it does not exist.
 - `producer/last_processed.json` stores progress so the producer can continue from the last processed record.
